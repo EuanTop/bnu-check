@@ -1,0 +1,18 @@
+/dist/
+/bnu-check
+/bnu-check.exe
+*.bnu*.json
+.DS_Store
+
+# Local documents and exported reports
+*.pdf
+*.doc
+*.docx
+*.tex
+*.bib
+*.xlsx
+*.json
+*.zip
+*.log
+.env
+.env.*
